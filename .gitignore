@@ -1,0 +1,114 @@
+# ============================================================
+# .gitignore — Python + Node.js 双技术栈
+# ============================================================
+
+# -------------------- Python --------------------
+# 虚拟环境
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+
+# 环境变量（仅保留示例文件）
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# 运行日志
+*.log
+logs/
+*.log.*
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本地数据（向量库、审计日志、上传文件等）
+backend/data/
+
+# 向量数据库本地存储
+vector_store/
+chroma_db/
+faiss_index/
+
+# Tesseract OCR 语言数据包（外部依赖，非项目源码）
+backend/tessdata/
+
+# 审计日志文件（运行时数据）
+backend/audit_logs.json
+
+# 分发构建
+dist/
+build/
+
+# -------------------- Node.js --------------------
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+.next/
+out/
+
+# 包管理器锁文件（团队统一使用 npm）
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# -------------------- IDE / 编辑器 --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# -------------------- 操作系统 --------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# -------------------- 敏感信息 --------------------
+# 证书 / 密钥
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# -------------------- 其他 --------------------
+# 临时文件
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# 测试覆盖率
+.nyc_output/
+coverage/
+
+# 代码检查
+.eslintcache
